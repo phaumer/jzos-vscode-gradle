@@ -16,13 +16,13 @@ repositories {
 }
 
 dependencies {
-    compileOnly 'com.ibm.jzos:ibm.jzos:3.1.3.3'
+    compileOnly 'com.ibm.jzos:ibm.jzos:4.0.0.0'
     testImplementation 'org.junit.jupiter:junit-jupiter:5.9.1'
 }
 
 java {
-    sourceCompatibility = 11
-    targetCompatibility = 11
+    sourceCompatibility = 21
+    targetCompatibility = 21
 }
 // tasks.withType(JavaCompile) {
 //     options.warnings = false
